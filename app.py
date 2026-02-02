@@ -1,7 +1,7 @@
 from flask import Flask, request, redirect
 import boto3
 import os
-
+print("new")
 app = Flask(__name__)
 
 # get bucket name from environment variable
